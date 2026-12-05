@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\hoinya\osnprog\bin\x64\Debug\net10.0\osnprog.exe
+C:\Users\user\Desktop\hoinya\osnprog\bin\x64\Debug\net10.0\osnprog.deps.json
+C:\Users\user\Desktop\hoinya\osnprog\bin\x64\Debug\net10.0\osnprog.runtimeconfig.json
+C:\Users\user\Desktop\hoinya\osnprog\bin\x64\Debug\net10.0\osnprog.dll
+C:\Users\user\Desktop\hoinya\osnprog\bin\x64\Debug\net10.0\osnprog.pdb
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.AssemblyInfo.cs
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.dll
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\refint\osnprog.dll
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.pdb
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\osnprog.genruntimeconfig.cache
+C:\Users\user\Desktop\hoinya\osnprog\obj\x64\Debug\net10.0\ref\osnprog.dll
